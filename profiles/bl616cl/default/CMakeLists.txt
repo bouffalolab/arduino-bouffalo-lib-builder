@@ -12,7 +12,8 @@ if(DEFINED ENV{BL_PREFIX_MAP_ROOT})
     sdk_add_compile_options("-ffile-prefix-map=$ENV{BL_SDK_BASE}=.")
 endif()
 
-# Profile configuration headers: FreeRTOSConfig.h, lwipopts_user.h, usb_config.h, mbedtls_sample_config.h and board_overlay.h.
+# Profile configuration headers: lwipopts_user.h, usb_config.h, mbedtls_sample_config.h and board_overlay.h.
+# FreeRTOSConfig.h comes from the SDK (Kconfig values) since v2.3.40; with COMPAT_V2 off it ignores app copies.
 sdk_add_include_directories(.)
 sdk_add_include_directories(board)
 

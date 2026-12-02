@@ -1,7 +1,7 @@
 {
   "sdk": {
     "repo": "https://github.com/bouffalolab/bouffalo_sdk.git",
-    "ref": "v2.3.39",
+    "ref": "v2.3.40",
     "patches": [
       {
         "file": "patches/sdk/newlib-mtimer-wall-clock.patch",
